@@ -1,2 +1,2 @@
-# p13_AnandaRiskaKhoiriah_25110203
+# InventoriLab_P07_25110203_Ananda
 
